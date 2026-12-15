@@ -1,4 +1,4 @@
-# AquaRadar Seguros
+# Almenara
 
 Demostración de una herramienta de seguros de empresa con tres perfiles conectados:
 

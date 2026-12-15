@@ -204,7 +204,7 @@ function tarjetasRol() {
 function mostrarPortada() {
   const p = $("#portada");
   p.innerHTML = `<div class="portadaIn">
-    <div class="pMark"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="12.5"/><circle cx="16" cy="16" r="6.5"/><path class="hand" d="M16 16 25 7"/><circle class="dot" cx="16" cy="16" r="2"/></svg><span class="bname">AquaRadar<sup>2</sup></span></div>
+    <div class="pMark"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="12.5"/><circle cx="16" cy="16" r="6.5"/><path class="hand" d="M16 16 25 7"/><circle class="dot" cx="16" cy="16" r="2"/></svg><span class="bname">Almenara</span></div>
     <h1 id="portadaT">El riesgo de una empresa, visto desde la calle y desde la mesa del suscriptor</h1>
     <p class="pLead">El comercial localiza negocios, prepara la visita y envía la propuesta. El suscriptor la recibe con los semáforos, el entorno a 250 m y una recomendación razonada, y decide. Elige con qué perfil quieres entrar; podrás cambiarlo arriba en cualquier momento.</p>
     <div class="rolCards">${tarjetasRol()}</div>
