@@ -146,7 +146,7 @@ function baseMap(id, zoom = 16, centro = [40.4203, -3.7058], enPagina = false) {
   const m = L.map(id, { zoomControl: false, attributionControl: true, scrollWheelZoom: !enPagina, dragging: !(enPagina && L.Browser.mobile), tap: false }).setView(centro, zoom);
   L.control.zoom({ position: "bottomleft" }).addTo(m);
   m.attributionControl.setPrefix(false);
-  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { attribution: "© OpenStreetMap", maxZoom: 19 }).addTo(m);
+  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { attribution: "© OpenStreetMap", maxZoom: 19, className: "tOSM" }).addTo(m);
   return m;
 }
 const SEM = { verde: "#1e8927", ambar: "#e0a100", rojo: "#dc3149", gris: "#8a97a6" };
@@ -232,3 +232,18 @@ $("#whoBtn").onclick = () => {
     }
   };
 };
+
+// Estética: clara (azules corporativos) u oscura «sonar»
+function pintarTema() {
+  const sonar = document.documentElement.dataset.tema === "sonar", b = $("#temaBtn");
+  b.setAttribute("aria-pressed", sonar); b.setAttribute("aria-label", sonar ? "Cambiar a la estética clara" : "Cambiar a la estética oscura"); b.title = sonar ? "Estética clara" : "Estética oscura";
+  document.querySelector('meta[name="theme-color"]').content = sonar ? "#070b12" : "#003781";
+  document.querySelector('meta[name="color-scheme"]').content = sonar ? "dark" : "light";
+}
+$("#temaBtn").onclick = () => {
+  const sonar = document.documentElement.dataset.tema !== "sonar";
+  if (sonar) document.documentElement.dataset.tema = "sonar"; else delete document.documentElement.dataset.tema;
+  store.set("tema", sonar ? "sonar" : "");
+  pintarTema();
+};
+pintarTema();
