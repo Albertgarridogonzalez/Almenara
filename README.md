@@ -6,7 +6,7 @@ Demostración de una herramienta de seguros de empresa con tres perfiles conecta
 - **Comercial**: radar de negocios a pie de calle, ficha con seguros que encajan, envío de la propuesta a suscripción, noticias de la zona, zonas, tablero de oportunidades, ruta y panel.
 - **Dirección**: resumen de negocio y cúmulos de capital.
 
-Publicada en https://albertgarridogonzalez.github.io/AquaRadarSeguros/
+Publicada en https://albertgarridogonzalez.github.io/Almenara/
 
 ## Qué es real y qué es de prueba
 
